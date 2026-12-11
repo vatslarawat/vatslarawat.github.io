@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -164,11 +163,26 @@
 
             <article class="project-card featured-project">
 
-                <img
-                    src="images/dissertation.png"
-                    alt="EVA-Tiny skin lesion classification application"
-                    class="project-image"
-                >
+                <div class="project-gallery">
+
+                    <img id="gallery-image" src="images/dissertation.png" alt="Skin lesion classification application"
+                        class="project-image" onclick="openGalleryImage()" title="Click to enlarge">
+
+                    <button class="gallery-prev" onclick="changeSlide(-1)" aria-label="Previous screenshot">
+                        &#10094;
+                    </button>
+
+                    <button class="gallery-next" onclick="changeSlide(1)" aria-label="Next screenshot">
+                        &#10095;
+                    </button>
+
+                    <div class="gallery-info">
+                        <p id="gallery-caption">AKIEC Classification</p>
+                        <span id="gallery-counter">1 / 5</span>
+                    </div>
+
+                </div>
+
 
                 <div class="project-content">
 
@@ -205,21 +219,13 @@
 
                     <div class="project-links">
 
-                        <a
-                            href="https://dermoscopy-eva-app-mporchndk8eml7jxsmces8.streamlit.app/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="demo-btn"
-                        >
+                        <a href="https://dermoscopy-eva-app-mporchndk8eml7jxsmces8.streamlit.app/" target="_blank"
+                            rel="noopener noreferrer" class="demo-btn">
                             Live Demo ↗
                         </a>
 
-                        <a
-                            href="https://github.com/vatslarawat/dermoscopy-eva-app"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="code-btn"
-                        >
+                        <a href="https://github.com/vatslarawat/dermoscopy-eva-app" target="_blank"
+                            rel="noopener noreferrer" class="code-btn">
                             Source Code ↗
                         </a>
 
@@ -337,3 +343,4 @@
 </body>
 
 </html>
+<script src="script.js"></script>
